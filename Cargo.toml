@@ -7,9 +7,9 @@ description = "Terminal serial nativo para Arduino, microcontroladores e switche
 license = "MIT"
 
 [dependencies]
-eframe = "0.37.0"
+eframe = "0.38.0"
 serialport = "4.10.1"
-fontique = { version = "0.11", features = ["fontconfig-dlopen"] }
+fontique = { version = "0.13", features = ["fontconfig-dlopen"] }
 # SSH em Rust puro (ring: compila fácil também no Windows)
 russh = { version = "0.65", default-features = false, features = ["ring", "rsa", "flate2"] }
 tokio = { version = "1", features = ["rt", "net", "time", "sync", "macros"] }
@@ -20,7 +20,7 @@ jiff = "1.0.1"
 zbus = { version = "5", default-features = false, features = ["blocking-api", "async-io"] }
 
 [target.'cfg(windows)'.dependencies]
-windows-registry = "0.100"
+windows-registry = "0.101"
 
 [target.'cfg(windows)'.build-dependencies]
 winresource = "0.1"
